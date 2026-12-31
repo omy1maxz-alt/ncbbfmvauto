@@ -1,19 +1,7 @@
 {
-  "connected": true,
-  "display_name": "ncbbfmv AI Songs",
-  "handle": "ncbbfmv",
-  "scopes": [
-    "user.info.basic",
-    "video.publish",
-    "video.upload"
-  ],
-  "upload": {
-    "filename": "demo_clip.mp4",
-    "bytes": 412935,
-    "size_mb": 0.4,
-    "publish_id": "v_inbox_file~v2.7725604886838052885",
-    "http_status": 201,
-    "final_status": "SEND_TO_USER_INBOX",
-    "time": "05:54:10"
-  }
+  "connected": false,
+  "display_name": null,
+  "handle": null,
+  "scopes": [],
+  "upload": null
 }
